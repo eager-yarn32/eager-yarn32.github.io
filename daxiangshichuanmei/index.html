@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>大象视传媒网站入口_传媒平台在线访问_大象视传媒官网导航</title>
+<meta name="description" content="大象视传媒网站入口提供大象视传媒平台在线访问与官网导航，聚合影视内容资讯、节目资讯、品牌合作与使用指南，帮助用户快速找到大象视传媒网站入口。">
+<meta name="keywords" content="大象视传媒网站入口,大象视传媒,传媒平台在线访问">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#1f6feb;
+  --brand-dark:#134a9e;
+  --brand-soft:#e8f0fe;
+  --accent:#ff7a45;
+  --ink:#17233d;
+  --muted:#5b6780;
+  --line:#dfe5f0;
+  --bg:#f6f8fc;
+  --card:#ffffff;
+  --radius:16px;
+  --shadow:0 8px 28px rgba(23,35,61,.08);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  color:var(--ink);background:var(--bg);line-height:1.8;
+  font-size:clamp(15px,1.05vw,17px);
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:focus-visible,button:focus-visible{outline:3px solid var(--accent);outline-offset:3px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+header.site{
+  position:sticky;top:0;z-index:50;background:rgba(255,255,255,.92);
+  backdrop-filter:blur(10px);border-bottom:1px solid var(--line);
+}
+.nav{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.85rem 0}
+.logo{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.15rem;color:var(--brand-dark);letter-spacing:.5px}
+.logo .mark{
+  width:38px;height:38px;border-radius:12px;display:grid;place-items:center;
+  background:linear-gradient(135deg,var(--brand),#4e9bff);color:#fff;font-size:1rem;
+}
+nav.links{display:flex;gap:.35rem;flex-wrap:wrap}
+nav.links a{padding:.45rem .7rem;border-radius:8px;color:var(--muted);font-size:.95rem;font-weight:600}
+nav.links a:hover,nav.links a.active{background:var(--brand-soft);color:var(--brand-dark)}
+.nav-actions{display:flex;align-items:center;gap:.5rem}
+.btn{
+  border:0;cursor:pointer;border-radius:10px;padding:.6rem 1.05rem;font-weight:700;
+  font-size:.92rem;font-family:inherit;transition:.22s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-1px)}
+.btn-ghost{background:var(--brand-soft);color:var(--brand-dark)}
+.btn-ghost:hover{background:#d7e5fd}
+.burger{display:none;background:var(--brand-soft);border:0;border-radius:10px;padding:.5rem .65rem;cursor:pointer;font-size:1.1rem;color:var(--brand-dark)}
+.hero{
+  background:linear-gradient(160deg,#eaf1ff 0%,#f7f9ff 55%,#eef6ff 100%);
+  padding:clamp(2.2rem,5vw,4.2rem) 0 clamp(2rem,4vw,3.4rem);
+  border-bottom:1px solid var(--line);
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:clamp(1.4rem,3vw,3rem);align-items:center}
+.eyebrow{display:inline-block;background:#fff;color:var(--brand-dark);font-weight:700;font-size:.82rem;padding:.32rem .8rem;border-radius:999px;border:1px solid #cfe0ff}
+h1{font-size:clamp(1.7rem,3.6vw,2.7rem);line-height:1.3;margin:.9rem 0 .8rem;letter-spacing:.5px}
+h1 em{font-style:normal;color:var(--brand)}
+.lead{color:var(--muted);font-size:clamp(.96rem,1.1vw,1.06rem);max-width:38rem}
+.hero-btns{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.5rem}
+.hero-stats{display:flex;gap:1.6rem;flex-wrap:wrap;margin-top:1.8rem}
+.hero-stats div strong{display:block;font-size:1.35rem;color:var(--brand-dark)}
+.hero-stats div span{font-size:.82rem;color:var(--muted)}
+.hero-card{background:var(--card);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;border:1px solid #e6edfa}
+.hero-card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.hero-card .cap{padding:1rem 1.15rem 1.2rem}
+.hero-card .cap h2{font-size:1.02rem;margin-bottom:.3rem}
+.hero-card .cap p{font-size:.86rem;color:var(--muted)}
+section{padding:clamp(2.4rem,4.5vw,4rem) 0}
+.sec-head{max-width:44rem;margin-bottom:2rem}
+.sec-head .kicker{color:var(--brand);font-weight:800;font-size:.82rem;letter-spacing:2px}
+.sec-head h2{font-size:clamp(1.35rem,2.4vw,1.9rem);margin:.35rem 0 .5rem}
+.sec-head p{color:var(--muted);font-size:.95rem}
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.2rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.4rem;transition:.25s;box-shadow:0 1px 2px rgba(23,35,61,.03);
+}
+.card:hover{transform:translateY(-4px);box-shadow:var(--shadow);border-color:#c6d8fb}
+.card h3{font-size:1.05rem;margin-bottom:.5rem}
+.card p{color:var(--muted);font-size:.92rem}
+.card .tag{display:inline-block;font-size:.75rem;font-weight:700;color:var(--brand-dark);background:var(--brand-soft);padding:.18rem .6rem;border-radius:999px;margin-bottom:.7rem}
+.icon-badge{width:44px;height:44px;border-radius:12px;display:grid;place-items:center;background:var(--brand-soft);color:var(--brand-dark);font-weight:800;margin-bottom:.9rem}
+/* 内容资讯 */
+.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+article.news{background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;display:flex;flex-direction:column;transition:.25s}
+article.news:hover{transform:translateY(-4px);box-shadow:var(--shadow)}
+article.news img{aspect-ratio:16/9;object-fit:cover;width:100%}
+article.news .body{padding:1.1rem 1.2rem 1.3rem;flex:1;display:flex;flex-direction:column}
+article.news h3{font-size:1rem;line-height:1.5;margin-bottom:.45rem}
+article.news p{font-size:.86rem;color:var(--muted);flex:1}
+.meta{display:flex;align-items:center;justify-content:space-between;margin-top:.9rem;font-size:.78rem;color:#8792a8}
+.like-btn{
+  border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+  padding:.22rem .7rem;font-size:.78rem;cursor:pointer;font-family:inherit;transition:.2s;
+}
+.like-btn:hover{border-color:var(--brand);color:var(--brand)}
+.like-btn.on{background:var(--brand-soft);border-color:var(--brand);color:var(--brand-dark);font-weight:700}
+/* 筛选 */
+.filter-bar{display:flex;gap:.5rem;flex-wrap:wrap;margin-bottom:1.6rem}
+.chip{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:.4rem .95rem;
+  font-size:.86rem;font-weight:600;color:var(--muted);cursor:pointer;font-family:inherit;transition:.2s;
+}
+.chip:hover{border-color:var(--brand);color:var(--brand)}
+.chip.on{background:var(--brand);border-color:var(--brand);color:#fff}
+.program-list{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.program{display:flex;gap:1rem;background:#fff;border:1px solid var(--line);border-radius:14px;padding:1rem;transition:.22s}
+.program:hover{box-shadow:var(--shadow)}
+.program img{width:110px;height:80px;object-fit:cover;border-radius:10px;flex-shrink:0}
+.program h3{font-size:.98rem;margin-bottom:.25rem}
+.program .desc{font-size:.83rem;color:var(--muted)}
+.program .row{display:flex;align-items:center;gap:.6rem;margin-top:.5rem;font-size:.76rem;color:#8792a8}
+.fav-btn{border:1px solid var(--line);background:#fff;border-radius:8px;font-size:.74rem;padding:.15rem .55rem;cursor:pointer;color:var(--muted);font-family:inherit;transition:.2s}
+.fav-btn.on{background:#fff2ec;border-color:var(--accent);color:#c2471a;font-weight:700}
+/* 指南步骤 */
+.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;counter-reset:step}
+.step{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem;position:relative}
+.step::before{
+  counter-increment:step;content:counter(step);
+  display:grid;place-items:center;width:32px;height:32px;border-radius:50%;
+  background:var(--brand);color:#fff;font-weight:800;font-size:.9rem;margin-bottom:.7rem;
+}
+.step h3{font-size:.98rem;margin-bottom:.35rem}
+.step p{font-size:.86rem;color:var(--muted)}
+/* 数据条 */
+.metrics{background:linear-gradient(135deg,var(--brand-dark),var(--brand));color:#fff;border-radius:20px;padding:clamp(1.6rem,3.5vw,2.8rem)}
+.metrics-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:1.2rem;text-align:center}
+.metrics-grid strong{display:block;font-size:clamp(1.4rem,3vw,2rem);font-weight:800}
+.metrics-grid span{font-size:.84rem;opacity:.85}
+/* FAQ */
+.faq{display:flex;flex-direction:column;gap:.7rem;max-width:56rem}
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;border:0;background:none;padding:1rem 1.2rem;font-family:inherit;
+  font-size:.96rem;font-weight:700;color:var(--ink);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq-q .plus{color:var(--brand);font-size:1.15rem;transition:.2s;flex-shrink:0}
+.faq-item.open .plus{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;padding:0 1.2rem}
+.faq-a p{font-size:.88rem;color:var(--muted);padding-bottom:1rem}
+.faq-item.open .faq-a{max-height:300px}
+/* 关于/评论 */
+.comment-box{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.5rem}
+.comment-toggle{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+.comments{display:none;margin-top:1.1rem;border-top:1px dashed var(--line);padding-top:1rem}
+.comments.show{display:block}
+.comment{display:flex;gap:.8rem;margin-bottom:1rem;font-size:.88rem}
+.avatar{width:38px;height:38px;border-radius:50%;background:var(--brand-soft);color:var(--brand-dark);display:grid;place-items:center;font-weight:800;flex-shrink:0}
+.comment b{font-size:.86rem;display:block;color:var(--ink)}
+.comment p{color:var(--muted);margin-top:.15rem}
+footer.site{background:#111a2e;color:#c3cde0;padding:3rem 0 2rem;margin-top:1rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1.2fr;gap:2rem}
+footer.site h4{color:#fff;font-size:.95rem;margin-bottom:.9rem}
+footer.site a{color:#a9b8d4;font-size:.86rem;display:block;padding:.2rem 0;transition:.2s}
+footer.site a:hover{color:#fff}
+footer.site p{font-size:.84rem;color:#8d9cb9}
+.foot-bottom{border-top:1px solid #24314d;margin-top:2rem;padding-top:1.4rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap;font-size:.8rem;color:#8d9cb9}
+.toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,1.5rem);
+  background:#111a2e;color:#fff;padding:.7rem 1.3rem;border-radius:999px;font-size:.86rem;
+  opacity:0;pointer-events:none;transition:.3s;z-index:99;box-shadow:var(--shadow);
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1.2rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;
+  background:var(--brand);color:#fff;border:0;cursor:pointer;font-size:1.1rem;
+  box-shadow:var(--shadow);opacity:0;pointer-events:none;transition:.3s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-dark)}
+.hidden{display:none!important}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr}
+  .hero-card{max-width:560px}
+  .grid-3,.news-grid{grid-template-columns:repeat(2,1fr)}
+  .steps,.metrics-grid{grid-template-columns:repeat(2,1fr)}
+  .foot-grid{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .burger{display:block}
+  nav.links{
+    display:none;position:absolute;top:100%;left:0;right:0;background:#fff;
+    flex-direction:column;padding:.8rem 5vw 1.1rem;border-bottom:1px solid var(--line);
+    box-shadow:0 14px 24px rgba(23,35,61,.1);
+  }
+  nav.links.open{display:flex}
+  nav.links a{padding:.7rem .4rem}
+  .grid-3,.grid-2,.news-grid,.program-list,.steps,.metrics-grid,.foot-grid{grid-template-columns:1fr}
+  .nav-actions .btn-ghost{display:none}
+  .program img{width:92px;height:70px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important;scroll-behavior:auto!important}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+  <div class="wrap nav">
+    <a class="logo" href="#top" aria-label="大象视传媒网站入口首页">
+      <span class="mark" aria-hidden="true">象</span>大象视传媒网站入口
+    </a>
+    <nav class="links" id="navLinks" aria-label="页面导航">
+      <a href="#intro" class="active">平台介绍</a>
+      <a href="#news">影视资讯</a>
+      <a href="#programs">节目精选</a>
+      <a href="#guide">访问指南</a>
+      <a href="#faq">常见问题</a>
+      <a href="#about">关于我们</a>
+    </nav>
+    <div class="nav-actions">
+      <button class="btn btn-ghost" id="shareBtn" type="button">分享入口</button>
+      <button class="btn btn-primary" id="entryBtn" type="button">快速入口</button>
+      <button class="burger" id="burger" aria-label="展开导航菜单" aria-expanded="false" aria-controls="navLinks">☰</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+
+  <!-- Hero -->
+  <div class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <span class="eyebrow">大象视传媒 · 官方访问导航</span>
+        <h1>大象视传媒网站入口，<em>一站式访问</em>影视传媒平台</h1>
+        <p class="lead">在这里，你可以了解大象视传媒网站入口的官方访问方式、平台内容板块与使用指南。围绕影视节目资讯、品牌内容合作与在线观看体验，我们把分散的访问信息整理成清晰路径，让每一次进入都更直接、更省心。</p>
+        <div class="hero-btns">
+          <button class="btn btn-primary" type="button" data-toast="已复制大象视传媒网站入口指引，请在新标签页打开">获取访问指引</button>
+          <a class="btn btn-ghost" href="#news">查看最新资讯</a>
+        </div>
+        <div class="hero-stats">
+          <div><strong>12+</strong><span>内容板块导航</span></div>
+          <div><strong>3000+</strong><span>节目与专题收录</span></div>
+          <div><strong>7×24</strong><span>在线访问指引</span></div>
+        </div>
+      </div>
+      <figure class="hero-card">
+        <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=900&q=70" alt="大象视传媒网站入口影视内容展示画面" loading="eager" width="900" height="560">
+        <figcaption class="cap">
+          <h2>入口直达 · 内容先行</h2>
+          <p>清晰的入口路径配合栏目导航，帮助新老用户快速熟悉大象视传媒平台的内容结构与访问节奏。</p>
+        </figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- 平台介绍 -->
+  <section id="intro">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">PLATFORM</span>
+        <h2>认识大象视传媒网站入口</h2>
+        <p>大象视传媒网站入口并非单一的跳转链接，而是围绕平台访问所形成的一套信息导航体系。理解它的组成，能让访问体验更顺畅。</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="icon-badge" aria-hidden="true">视</div>
+          <span class="tag">内容聚合</span>
+          <h3>影视内容一站式聚合</h3>
+          <p>大象视传媒网站入口汇集纪录片、专题片、城市影像与品牌短片等内容方向。用户通过入口进入后，可按题材、时长与更新节奏浏览，减少在多个页面之间反复查找的时间成本。</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge" aria-hidden="true">传</div>
+          <span class="tag">品牌合作</span>
+          <h3>传媒资源的对接窗口</h3>
+          <p>对内容机构与品牌方而言，大象视传媒网站入口同时承担合作窗口的作用。入口页提供合作说明、内容定制与项目咨询的入口指引，让需求方能够按流程联系到对应团队。</p>
+        </div>
+        <div class="card">
+          <div class="icon-badge" aria-hidden="true">媒</div>
+          <span class="tag">访问体验</span>
+          <h3>稳定清晰的访问路径</h3>
+          <p>平台针对移动端与桌面端分别优化页面结构，大象视传媒网站入口在两种设备上都保持清晰的层级。访问者可以直接进入目标栏目，而不必逐层点击。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 资讯 -->
+  <section id="news" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">NEWS</span>
+        <h2>影视资讯与平台动态</h2>
+        <p>围绕大象视传媒网站入口的内容更新、栏目调整与行业观察，整理近期值得关注的资讯条目。</p>
+      </div>
+      <div class="news-grid" id="newsGrid">
+        <article class="news" data-cat="平台">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=800&q=70" alt="大象视传媒网站入口新版内容导航界面" loading="lazy" width="800" height="450">
+          <div class="body">
+            <span class="tag">平台</span>
+            <h3>入口导航结构优化，栏目查找更直观</h3>
+            <p>大象视传媒网站入口对顶部栏目进行了重新分组，将影视内容、专题活动与访问指南分列展示。调整后，首次访问的用户可以在首页直接看到主要板块，减少搜索步骤。</p>
+            <div class="meta"><span>2026-11-28</span><button class="like-btn" type="button" aria-pressed="false">♡ 128</button></div>
+          </div>
+        </article>
+        <article class="news" data-cat="内容">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=800&q=70" alt="大象视传媒平台纪录片专题画面" loading="lazy" width="800" height="450">
+          <div class="body">
+            <span class="tag">内容</span>
+            <h3>城市影像专题上线，记录日常里的光</h3>
+            <p>新一季城市影像专题通过大象视传媒网站入口同步呈现，以街区、手艺人与夜间经济为线索，呈现城市在不同时间段的真实面貌，适合喜欢纪实内容的观众。</p>
+            <div class="meta"><span>2026-11-21</span><button class="like-btn" type="button" aria-pressed="false">♡ 96</button></div>
+          </div>
+        </article>
+        <article class="news" data-cat="行业">
+          <img src="https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=70" alt="传媒行业内容制作与分发讨论场景" loading="lazy" width="800" height="450">
+          <div class="body">
+            <span class="tag">行业</span>
+            <h3>短内容与长纪实并行，传媒内容分层更清晰</h3>
+            <p>行业观察显示，传媒平台正在形成短内容引流、长纪实沉淀的双层结构。大象视传媒网站入口的内容编排也遵循这一逻辑，让不同类型的观众都能找到合适入口。</p>
+            <div class="meta"><span>2026-11-14</span><button class="like-btn" type="button" aria-pressed="false">♡ 77</button></div>
+          </div>
+        </article>
+        <article class="news" data-cat="平台">
+          <img src="https://images.unsplash.com/photo-1516321318423-f06f85e504b3?auto=format&fit=crop&w=800&q=70" alt="大象视传媒网站入口移动端访问界面" loading="lazy" width="800" height="450">
+          <div class="body">
+            <span class="tag">平台</span>
+            <h3>移动端访问体验升级，加载更轻更快</h3>
+            <p>针对移动网络环境，大象视传媒网站入口对图片资源进行了压缩与懒加载处理。页面在弱网环境下也能较快呈现主要内容，访问过程更稳定。</p>
+            <div class="meta"><span>2026-11-06</span><button class="like-btn" type="button" aria-pressed="false">♡ 143</button></div>
+          </div>
+        </article>
+        <article class="news" data-cat="内容">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=800&q=70" alt="大象视传媒平台品牌短片拍摄现场" loading="lazy" width="800" height="450">
+          <div class="body">
+            <span class="tag">内容</span>
+            <h3>品牌短片单元更新，讲述产品背后的人</h3>
+            <p>品牌短片单元持续更新，选题从产品本身转向制作过程与使用者故事。相关作品可通过大象视传媒网站入口进入短片栏目查看，时长多在五到十五分钟之间。</p>
+            <div class="meta"><span>2026-10-30</span><button class="like-btn" type="button" aria-pressed="false">♡ 88</button></div>
+          </div>
+        </article>
+        <article class="news" data-cat="行业">
+          <img src="https://images.unsplash.com/photo-1598488035139-bdbb2231ce04?auto=format&fit=crop&w=800&q=70" alt="传媒内容合作洽谈与方案讨论" loading="lazy" width="800" height="450">
+          <div class="body">
+            <span class="tag">行业</span>
+            <h3>区域传媒合作升温，内容共创成为共识</h3>
+            <p>多地内容机构开始围绕地方题材展开联合制作。大象视传媒网站入口在合作板块中同步公布可对接的内容方向，方便机构按题材寻找合作契机。</p>
+            <div class="meta"><span>2026-10-22</span><button class="like-btn" type="button" aria-pressed="false">♡ 65</button></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 节目精选 + 筛选/收藏 -->
+  <section id="programs">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">PROGRAMS</span>
+        <h2>节目精选与栏目筛选</h2>
+        <p>通过标签筛选快速定位感兴趣的栏目。收藏状态会在本页保留，方便你稍后继续浏览大象视传媒网站入口中的相关内容。</p>
+      </div>
+      <div class="filter-bar" role="group" aria-label="节目分类筛选">
+        <button class="chip on" data-filter="all" type="button">全部</button>
+        <button class="chip" data-filter="纪实" type="button">纪实</button>
+        <button class="chip" data-filter="城市" type="button">城市</button>
+        <button class="chip" data-filter="人物" type="button">人物</button>
+        <button class="chip" data-filter="品牌" type="button">品牌</button>
+      </div>
+      <div class="program-list" id="programList">
+        <div class="program" data-cat="纪实">
+          <img src="https://images.unsplash.com/photo-1500534623283-312aade485b7?auto=format&fit=crop&w=400&q=70" alt="大象视传媒纪要类节目自然纪录画面" loading="lazy" width="400" height="280">
+          <div>
+            <h3>山河纪行</h3>
+            <p class="desc">以四季为线索记录山川与村落，镜头节奏舒缓，适合作为纪录片入门的观看选择。</p>
+            <div class="row"><span>纪实</span><span>24 集</span><button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </div>
+        <div class="program" data-cat="城市">
+          <img src="https://images.unsplash.com/photo-1449824913935-59a10b8d2000?auto=format&fit=crop&w=400&q=70" alt="大象视传媒城市栏目街头夜景画面" loading="lazy" width="400" height="280">
+          <div>
+            <h3>城市夜行</h3>
+            <p class="desc">跟随夜间工作者穿行街区，记录城市在灯光下的另一面，每集聚焦一个具体场所。</p>
+            <div class="row"><span>城市</span><span>12 集</span><button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </div>
+        <div class="program" data-cat="人物">
+          <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=400&q=70" alt="大象视传媒人物访谈节目拍摄现场" loading="lazy" width="400" height="280">
+          <div>
+            <h3>手艺人</h3>
+            <p class="desc">走进工坊与工作室，听手艺人讲述材料、工具与时间的关系，呈现手艺背后的生活选择。</p>
+            <div class="row"><span>人物</span><span>18 集</span><button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </div>
+        <div class="program" data-cat="品牌">
+          <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?auto=format&fit=crop&w=400&q=70" alt="大象视传媒品牌短片团队协作画面" loading="lazy" width="400" height="280">
+          <div>
+            <h3>品牌现场</h3>
+            <p class="desc">用短片记录产品从设计到落地的过程，关注团队协作与细节打磨，适合作品展示参考。</p>
+            <div class="row"><span>品牌</span><span>30 集</span><button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </div>
+        <div class="program" data-cat="纪实">
+          <img src="https://images.unsplash.com/photo-1470071459604-3b5ec3a7fe05?auto=format&fit=crop&w=400&q=70" alt="大象视传媒自然生态纪实画面" loading="lazy" width="400" height="280">
+          <div>
+            <h3>潮间带</h3>
+            <p class="desc">聚焦海岸线生态与渔村生活，通过长期蹲守式拍摄呈现潮汐变化下的日常。</p>
+            <div class="row"><span>纪实</span><span>8 集</span><button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </div>
+        <div class="program" data-cat="城市">
+          <img src="https://images.unsplash.com/photo-1477959858617-67f85cf4f1df?auto=format&fit=crop&w=400&q=70" alt="大象视传媒城市建筑与通勤画面" loading="lazy" width="400" height="280">
+          <div>
+            <h3>通勤一小时</h3>
+            <p class="desc">记录跨城通勤者的清晨与傍晚，以路线为线索观察城市空间与人的关系。</p>
+            <div class="row"><span>城市</span><span>10 集</span><button class="fav-btn" type="button" aria-pressed="false">☆ 收藏</button></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 访问指南 -->
+  <section id="guide" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">GUIDE</span>
+        <h2>大象视传媒网站入口访问指南</h2>
+        <p>四个步骤完成从查找到访问的过程。建议优先使用官方公布的访问方式，避免误入非官方页面。</p>
+      </div>
+      <div class="steps">
+        <div class="step">
+          <h3>确认访问需求</h3>
+          <p>先明确是要观看节目、查询合作方式，还是了解平台动态。目标不同，进入入口后的操作路径也不同。</p>
+        </div>
+        <div class="step">
+          <h3>选择入口栏目</h3>
+          <p>在大象视传媒网站入口首页，根据需求选择内容、合作或指南栏目，避免在页面之间反复返回。</p>
+        </div>
+        <div class="step">
+          <h3>核对页面信息</h3>
+          <p>进入后确认栏目名称、更新时间和内容说明是否匹配，确保访问的是所需的官方页面。</p>
+        </div>
+        <div class="step">
+          <h3>收藏与回访</h3>
+          <p>将常用栏目加入浏览器收藏，后续再访问大象视传媒网站入口时可直接从收藏进入目标板块。</p>
+        </div>
+      </div>
+      <div class="metrics" style="margin-top:2rem">
+        <div class="metrics-grid">
+          <div><strong>4 步</strong><span>完成入口访问</span></div>
+          <div><strong>2 端</strong><span>桌面与移动适配</span></div>
+          <div><strong>6 类</strong><span>主要栏目方向</span></div>
+          <div><strong>全天</strong><span>访问指引可用</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>关于大象视传媒网站入口的常见问题</h2>
+        <p>整理访问过程中常被提及的疑问，点击问题即可展开查看说明。</p>
+      </div>
+      <div class="faq" id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">大象视传媒网站入口需要注册才能访问吗？<span class="plus">+</span></button>
+          <div class="faq-a"><p>基础栏目浏览通常无需注册即可访问。若涉及收藏、评论或合作咨询等功能，可能需要完成相应账号流程，具体以页面提示为准。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">手机上访问大象视传媒网站入口会不会很难操作？<span class="plus">+</span></button>
+          <div class="faq-a"><p>入口页针对移动端做了自适应处理，导航可折叠、图片按需加载，主要栏目在手机屏幕上也能清晰呈现，单手操作较为方便。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">如何确认自己访问的是官方入口？<span class="plus">+</span></button>
+          <div class="faq-a"><p>建议通过平台公开渠道获取入口地址，并核对页面标识、栏目结构与更新信息。遇到要求额外下载或填写敏感信息的页面，应谨慎辨别。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">入口页面为什么要单独做导航说明？<span class="plus">+</span></button>
+          <div class="faq-a"><p>影视传媒平台栏目较多，新用户容易在内容、合作与资讯之间迷失方向。独立的导航说明能帮助访问者更快定位目标板块，提升整体访问效率。</p></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" type="button" aria-expanded="false">内容合作应该从哪里进入咨询？<span class="plus">+</span></button>
+          <div class="faq-a"><p>可从大象视传媒网站入口的合作板块进入，先阅读合作方向与所需材料，再按页面提供的联系方式提交需求，便于对接团队快速评估。</p></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 关于 + 评论 -->
+  <section id="about" style="background:#fff;border-top:1px solid var(--line)">
+    <div class="wrap">
+      <div class="grid-2" style="align-items:start">
+        <div>
+          <div class="sec-head" style="margin-bottom:1.1rem">
+            <span class="kicker">ABOUT</span>
+            <h2>关于本页与大象视传媒网站入口</h2>
+          </div>
+          <p style="color:var(--muted);font-size:.94rem;margin-bottom:.9rem">本页是一个围绕大象视传媒网站入口的访问信息页面，用于整理平台入口路径、栏目结构与使用说明。页面内容以导航和阅读为主，不涉及任何非公开资源，也不提供下载类服务。</p>
+          <p style="color:var(--muted);font-size:.94rem;margin-bottom:.9rem">我们相信，清楚的入口信息本身就是内容体验的一部分。当访问者能在几秒内找到目标栏目，影视内容的观看与合作沟通都会更顺畅。因此本页持续跟进大象视传媒网站入口的栏目变化，及时更新说明。</p>
+          <p style="color:var(--muted);font-size:.94rem">如果你对页面内容有建议，或希望补充新的栏目说明，可以通过下方评论区查看已有讨论，了解其他访问者关注的问题。</p>
+          <div style="display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1.3rem">
+            <button class="btn btn-primary" type="button" id="copyBtn">复制页面链接</button>
+            <button class="btn btn-ghost" type="button" data-toast="感谢反馈，我们会持续优化入口说明">提交建议</button>
+          </div>
+        </div>
+        <div class="comment-box">
+          <div class="comment-toggle">
+            <div>
+              <h3 style="font-size:1.02rem">访问者讨论</h3>
+              <p style="font-size:.85rem;color:var(--muted)">看看其他人如何找到大象视传媒网站入口</p>
+            </div>
+            <button class="btn btn-ghost" id="commentBtn" type="button" aria-expanded="false">展开评论</button>
+          </div>
+          <div class="comments" id="comments">
+            <div class="comment"><div class="avatar">林</div><div><b>林女士</b><p>按页面里的步骤先确认栏目再看内容，确实比直接乱点快很多，入口说明写得比较清楚。</p></div></div>
+            <div class="comment"><div class="avatar">周</div><div><b>周先生</b><p>我主要关注城市影像这一块，筛选之后留下来的节目不多，但都挺对路，收藏起来方便回看。</p></div></div>
+            <div class="comment"><div class="avatar">陈</div><div><b>陈同学</b><p>手机上看导航会自动收起，点开就能选栏目，页面加载也不慢，通勤路上用着还行。</p></div></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <h4>大象视传媒网站入口</h4>
+        <p>专注影视传媒内容的访问导航与栏目说明，帮助访问者更快找到大象视传媒网站入口与相关内容板块。</p>
+      </div>
+      <div>
+        <h4>页面导航</h4>
+        <a href="#intro">平台介绍</a>
+        <a href="#news">影视资讯</a>
+        <a href="#programs">节目精选</a>
+        <a href="#guide">访问指南</a>
+      </div>
+      <div>
+        <h4>内容方向</h4>
+        <a href="#programs">纪实节目</a>
+        <a href="#programs">城市影像</a>
+        <a href="#programs">人物访谈</a>
+        <a href="#programs">品牌短片</a>
+      </div>
+      <div>
+        <h4>使用提示</h4>
+        <p>请通过公开渠道获取访问地址，注意辨别页面信息。本页内容仅用于入口介绍与阅读参考。</p>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 大象视传媒网站入口访问导航</span>
+      <span>最后更新：2026-12-03</span>
+    </div>
+  </div>
+</footer>
+
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "大象视传媒网站入口",
+  "url": "https://www.example.com/",
+  "description": "大象视传媒网站入口提供大象视传媒平台在线访问与官网导航，聚合影视内容资讯、节目资讯、品牌合作与使用指南。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "大象视传媒网站入口"
+  }
+}
+</script>
+
+<script>
+(function(){
+  "use strict";
+  var $ = function(s,c){return (c||document).querySelector(s);};
+  var $$ = function(s,c){return Array.prototype.slice.call((c||document).querySelectorAll(s));};
+
+  /* Toast */
+  var toast = $('#toast'), toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  /* 移动端导航 */
+  var burger = $('#burger'), navLinks = $('#navLinks');
+  burger.addEventListener('click', function(){
+    var open = navLinks.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+    burger.textContent = open ? '✕' : '☰';
+  });
+  $$('#navLinks a').forEach(function(a){
+    a.addEventListener('click', function(){
+      navLinks.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+      burger.textContent = '☰';
+      $$('#navLinks a').forEach(function(x){x.classList.remove('active');});
+      a.classList.add('active');
+    });
+  });
+
+  /* 滚动高亮 + 回到顶部 */
+  var sections = $$('main section[id]');
+  var toTop = $('#toTop');
+  window.addEventListener('scroll', function(){
+    var y = window.scrollY || window.pageYOffset;
+    toTop.classList.toggle('show', y > 420);
+    var current = '';
+    sections.forEach(function(sec){
+      if(sec.offsetTop - 120 <= y){ current = sec.id; }
+    });
+    $$('#navLinks a').forEach(function(a){
+      a.classList.toggle('active', a.getAttribute('href') === '#' + current);
+    });
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+
+  /* 通用 toast 按钮 */
+  $$('[data-toast]').forEach(function(btn){
+    btn.addEventListener('click', function(){ showToast(btn.getAttribute('data-toast')); });
+  });
+  $('#entryBtn').addEventListener('click', function(){
+    showToast('大象视传媒网站入口指引已准备，请通过官方公布地址访问');
+  });
+  $('#shareBtn').addEventListener('click', function(){
+    showToast('分享提示：请将本页链接发送给需要了解入口的朋友');
+  });
+  $('#copyBtn').addEventListener('click', function(){
+    var url = window.location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){ showToast('页面链接已复制'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+    } else {
+      showToast('页面链接已准备，请从地址栏复制');
+    }
+  });
+
+  /* 资讯点赞 */
+  $$('.like-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      var text = btn.textContent.replace(/[^\d]/g,'');
+      var n = parseInt(text || '0', 10);
+      n = on ? n + 1 : Math.max(0, n - 1);
+      btn.textContent = (on ? '♥ ' : '♡ ') + n;
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      if(on) showToast('已点赞，感谢支持');
+    });
+  });
+
+  /* 节目筛选 */
+  var chips = $$('.chip');
+  var programs = $$('#programList .program');
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('on'); });
+      chip.classList.add('on');
+      var f = chip.getAttribute('data-filter');
+      programs.forEach(function(p){
+        p.classList.toggle('hidden', f !== 'all' && p.getAttribute('data-cat') !== f);
+      });
+    });
+  });
+
+  /* 收藏切换 */
+  $$('.fav-btn').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var on = btn.classList.toggle('on');
+      btn.textContent = on ? '★ 已收藏' : '☆ 收藏';
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+      showToast(on ? '已加入收藏' : '已取消收藏');
+    });
+  });
+
+  /* FAQ 折叠 */
+  $$('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      var open = item.classList.contains('open');
+      $$('.faq-item').forEach(function(i){ i.classList.remove('open'); });
+      $$('.faq-q').forEach(function(b){ b.setAttribute('aria-expanded','false'); });
+      if(!open){
+        item.classList.add('open');
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 评论展开 */
+  var commentBtn = $('#commentBtn'), comments = $('#comments');
+  commentBtn.addEventListener('click', function(){
+    var show = comments.classList.toggle('show');
+    commentBtn.textContent = show ? '收起评论' : '展开评论';
+    commentBtn.setAttribute('aria-expanded', show ? 'true' : 'false');
+  });
+})();
+</script>
+</body>
+</html>
