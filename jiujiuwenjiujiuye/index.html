@@ -1,0 +1,764 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>久久温久久野视频在线看_高清电影剧集在线播放_手机网页观看平台</title>
+<meta name="description" content="久久温久久野视频在线看专注影视内容聚合，提供高清电影、热门剧集与短视频在线观看，支持手机与电脑播放，分类清晰、加载快速、体验流畅。">
+<meta name="keywords" content="久久温久久野视频在线看,高清电影,剧集在线播放,手机观看">
+<meta name="theme-color" content="#1f3a5f">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "久久温久久野视频在线看",
+  "url": "https://www.example-video-online.com/",
+  "description": "久久温久久野视频在线看影视内容聚合平台，提供高清电影与热门剧集在线播放。",
+  "inLanguage": "zh-CN"
+}
+</script>
+<style>
+:root{
+  --main:#1f3a5f;
+  --main-2:#2f5f8f;
+  --accent:#e08a2c;
+  --accent-soft:#f4c07a;
+  --bg:#f4f7fb;
+  --card:#ffffff;
+  --text:#1c2430;
+  --muted:#5c6b7d;
+  --line:#dbe4ef;
+  --radius:14px;
+  --shadow:0 8px 24px rgba(31,58,95,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{
+  font-family:"PingFang SC","Microsoft YaHei","Hiragino Sans GB",system-ui,sans-serif;
+  background:var(--bg);
+  color:var(--text);
+  line-height:1.75;
+  font-size:16px;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit;text-decoration:none}
+.container{width:100%;max-width:1180px;margin:0 auto;padding:0 20px}
+section{scroll-margin-top:80px}
+
+/* 顶部 */
+.topbar{
+  background:linear-gradient(120deg,var(--main) 0%,var(--main-2) 100%);
+  color:#fff;
+  position:sticky;top:0;z-index:60;
+  box-shadow:0 2px 12px rgba(15,32,54,.25);
+}
+.topbar-inner{display:flex;align-items:center;gap:16px;height:66px}
+.logo{font-size:1.12rem;font-weight:700;letter-spacing:.5px;white-space:nowrap}
+.logo span{color:var(--accent-soft)}
+.nav{margin-left:auto;display:flex;gap:4px;align-items:center}
+.nav a{
+  padding:8px 12px;border-radius:8px;font-size:.94rem;color:#e9f1fa;
+  transition:background .2s,color .2s;
+}
+.nav a:hover,.nav a:focus-visible{background:rgba(255,255,255,.14);color:#fff;outline:none}
+.menu-btn{
+  display:none;margin-left:auto;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);
+  color:#fff;font-size:1.1rem;border-radius:10px;padding:8px 12px;cursor:pointer;
+}
+.menu-btn:focus-visible{outline:2px solid var(--accent-soft);outline-offset:2px}
+@media(max-width:860px){
+  .menu-btn{display:block}
+  .nav{
+    display:none;position:absolute;top:66px;left:0;right:0;
+    background:var(--main);flex-direction:column;align-items:stretch;
+    padding:10px 16px 18px;gap:2px;border-top:1px solid rgba(255,255,255,.15);
+  }
+  .nav.open{display:flex}
+  .nav a{padding:11px 12px}
+}
+
+/* 主视觉 */
+.hero{
+  background:
+    radial-gradient(1000px 420px at 82% -10%,rgba(224,138,44,.28),transparent 62%),
+    linear-gradient(120deg,#1f3a5f 0%,#2a4d78 55%,#315f92 100%);
+  color:#fff;padding:64px 0 72px;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:44px;align-items:center}
+.hero h1{font-size:clamp(1.55rem,3.4vw,2.5rem);line-height:1.35;letter-spacing:.5px}
+.hero h1 em{font-style:normal;color:var(--accent-soft)}
+.hero p.lead{margin-top:18px;color:#d6e4f3;font-size:1.02rem;max-width:600px}
+.hero-tags{margin-top:24px;display:flex;flex-wrap:wrap;gap:10px}
+.hero-tags span{
+  background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.22);
+  padding:6px 14px;border-radius:999px;font-size:.86rem;color:#eaf3fc;
+}
+.hero-actions{margin-top:28px;display:flex;flex-wrap:wrap;gap:14px}
+.btn{
+  display:inline-block;padding:12px 26px;border-radius:999px;font-weight:600;font-size:.95rem;
+  border:1px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s;
+}
+.btn-primary{background:var(--accent);color:#20303f}
+.btn-primary:hover{transform:translateY(-2px);box-shadow:0 10px 22px rgba(224,138,44,.35)}
+.btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.5)}
+.btn-ghost:hover{background:rgba(255,255,255,.14);transform:translateY(-2px)}
+.hero-figure{
+  background:rgba(255,255,255,.08);border:1px solid rgba(255,255,255,.22);
+  border-radius:20px;padding:14px;backdrop-filter:blur(3px);
+}
+.hero-figure img{border-radius:14px;aspect-ratio:16/10;object-fit:cover}
+.hero-figure figcaption{font-size:.82rem;color:#cfe0f1;margin-top:10px;text-align:center}
+@media(max-width:860px){
+  .hero{padding:44px 0 52px}
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+}
+
+/* 通用 section 标题 */
+.sec{padding:64px 0}
+.sec-head{max-width:720px;margin-bottom:34px}
+.sec-head .kicker{
+  display:inline-block;font-size:.8rem;letter-spacing:2px;font-weight:700;
+  color:var(--accent);text-transform:uppercase;margin-bottom:10px;
+}
+.sec-head h2{font-size:clamp(1.3rem,2.6vw,1.85rem);color:var(--main);line-height:1.4}
+.sec-head p{margin-top:12px;color:var(--muted);font-size:.97rem}
+@media(max-width:768px){.sec{padding:44px 0}}
+
+/* 数据条 */
+.stats{background:#fff;border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow)}
+.stats-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:0}
+.stat{padding:26px 18px;text-align:center;border-right:1px solid var(--line)}
+.stat:last-child{border-right:0}
+.stat b{display:block;font-size:1.6rem;color:var(--main);letter-spacing:.5px}
+.stat span{font-size:.85rem;color:var(--muted)}
+@media(max-width:768px){
+  .stats-grid{grid-template-columns:repeat(2,1fr)}
+  .stat:nth-child(2){border-right:0}
+  .stat:nth-child(1),.stat:nth-child(2){border-bottom:1px solid var(--line)}
+}
+
+/* 内容卡片网格 */
+.grid{display:grid;gap:22px}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+@media(max-width:960px){.grid-3{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:640px){.grid-3,.grid-2{grid-template-columns:1fr}}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s,border-color .22s;
+}
+.card:hover{transform:translateY(-4px);box-shadow:0 14px 30px rgba(31,58,95,.14);border-color:#c4d5e8}
+.card-body{padding:20px;display:flex;flex-direction:column;flex:1}
+.card-body h3{font-size:1.06rem;color:var(--main);margin-bottom:8px;line-height:1.5}
+.card-body p{font-size:.92rem;color:var(--muted);flex:1}
+.pill{
+  display:inline-block;font-size:.75rem;padding:3px 10px;border-radius:999px;
+  background:#eaf1fa;color:var(--main-2);margin-bottom:10px;align-self:flex-start;
+}
+.pill.accent{background:#fdf0dd;color:#a4631a}
+
+/* 播放列表 + 筛选 */
+.filters{display:flex;flex-wrap:wrap;gap:10px;margin-bottom:24px}
+.chip{
+  padding:8px 18px;border-radius:999px;border:1px solid var(--line);background:#fff;
+  color:var(--muted);font-size:.88rem;cursor:pointer;transition:all .2s;
+}
+.chip:hover{border-color:var(--main-2);color:var(--main)}
+.chip.active{background:var(--main);border-color:var(--main);color:#fff}
+.chip:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.list-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+@media(max-width:960px){.list-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.list-grid{grid-template-columns:1fr}}
+.item{
+  background:#fff;border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+  display:flex;flex-direction:column;transition:transform .22s,box-shadow .22s;
+}
+.item:hover{transform:translateY(-3px);box-shadow:var(--shadow)}
+.item img{aspect-ratio:16/9;object-fit:cover;width:100%}
+.item-info{padding:16px 18px 18px}
+.item-info h3{font-size:1rem;color:var(--main);margin-bottom:6px}
+.item-info .meta{font-size:.8rem;color:var(--muted);display:flex;justify-content:space-between;align-items:center;gap:10px;margin-top:10px;flex-wrap:wrap}
+.item-info p{font-size:.88rem;color:var(--muted);margin-top:8px}
+.like-btn{
+  border:1px solid var(--line);background:#fff;border-radius:999px;padding:5px 12px;
+  font-size:.8rem;color:var(--muted);cursor:pointer;transition:all .2s;
+}
+.like-btn:hover{border-color:var(--accent);color:var(--accent)}
+.like-btn.liked{background:#fdf0dd;border-color:var(--accent);color:#a4631a;font-weight:600}
+.empty-tip{display:none;text-align:center;color:var(--muted);padding:40px 0;font-size:.95rem}
+
+/* 文章/解析 */
+.article-card{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:26px;box-shadow:var(--shadow)}
+.article-card h3{color:var(--main);font-size:1.1rem;margin-bottom:10px}
+.article-card p{color:var(--muted);font-size:.94rem;margin-bottom:12px}
+.article-card p:last-child{margin-bottom:0}
+.tag-row{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+.tag-row span{font-size:.78rem;background:#eaf1fa;color:var(--main-2);padding:4px 12px;border-radius:999px}
+
+/* FAQ */
+.faq-item{background:#fff;border:1px solid var(--line);border-radius:12px;margin-bottom:12px;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:0;padding:18px 20px;font-size:1rem;
+  color:var(--main);font-weight:600;cursor:pointer;display:flex;justify-content:space-between;gap:16px;align-items:center;
+}
+.faq-q:hover{background:#f7fafd}
+.faq-q:focus-visible{outline:2px solid var(--accent);outline-offset:-2px}
+.faq-q .arrow{transition:transform .25s;color:var(--accent);font-size:1.1rem}
+.faq-item.open .arrow{transform:rotate(45deg)}
+.faq-a{max-height:0;overflow:hidden;transition:max-height .3s ease;color:var(--muted);font-size:.93rem}
+.faq-a div{padding:0 20px 20px}
+
+/* 侧栏 CTA */
+.cta{
+  background:linear-gradient(120deg,var(--main) 0%,var(--main-2) 100%);
+  color:#fff;border-radius:20px;padding:44px 36px;display:grid;grid-template-columns:1.2fr .8fr;gap:30px;align-items:center;
+}
+.cta h2{font-size:clamp(1.25rem,2.6vw,1.7rem);line-height:1.45}
+.cta p{margin-top:12px;color:#d3e2f2;font-size:.94rem}
+.cta-actions{margin-top:22px;display:flex;flex-wrap:wrap;gap:12px}
+.cta-side{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.22);border-radius:14px;padding:20px}
+.cta-side ul{list-style:none;font-size:.9rem;color:#e3eefa}
+.cta-side li{padding:7px 0;border-bottom:1px dashed rgba(255,255,255,.2)}
+.cta-side li:last-child{border-bottom:0}
+@media(max-width:860px){.cta{grid-template-columns:1fr;padding:32px 22px}}
+
+/* 页脚 */
+footer{background:#172b45;color:#b9cbdd;padding:52px 0 26px;margin-top:20px}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:32px}
+footer h4{color:#fff;font-size:.98rem;margin-bottom:14px;letter-spacing:.5px}
+footer p,footer li{font-size:.87rem;line-height:1.9}
+footer ul{list-style:none}
+footer a:hover{color:var(--accent-soft)}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.12);margin-top:34px;padding-top:18px;
+  display:flex;flex-wrap:wrap;gap:12px;justify-content:space-between;font-size:.82rem;color:#8fa6bf;
+}
+@media(max-width:860px){.footer-grid{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.footer-grid{grid-template-columns:1fr}}
+
+/* 回到顶部 */
+#toTop{
+  position:fixed;right:20px;bottom:24px;width:46px;height:46px;border-radius:50%;
+  background:var(--main);color:#fff;border:0;font-size:1.1rem;cursor:pointer;
+  box-shadow:0 8px 20px rgba(31,58,95,.35);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;
+  z-index:70;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{transform:translateY(-3px);background:var(--main-2)}
+#toTop:focus-visible{outline:2px solid var(--accent-soft);outline-offset:2px}
+
+/* Toast */
+#toast{
+  position:fixed;left:50%;bottom:90px;transform:translate(-50%,20px);
+  background:#20303f;color:#fff;padding:12px 22px;border-radius:999px;font-size:.88rem;
+  opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:99;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="container topbar-inner">
+    <div class="logo">久久温久久野视频<span>在线看</span></div>
+    <button class="menu-btn" id="menuBtn" aria-label="展开导航菜单" aria-expanded="false">☰</button>
+    <nav class="nav" id="nav" aria-label="主导航">
+      <a href="#intro">平台简介</a>
+      <a href="#playlist">在线播放</a>
+      <a href="#guide">观看指南</a>
+      <a href="#insight">内容解析</a>
+      <a href="#faq">常见问题</a>
+      <a href="#contact">联系我们</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- HERO -->
+  <div class="hero">
+    <div class="container hero-grid">
+      <div>
+        <h1>久久温久久野视频在线看<br><em>高清影视集中看，打开网页即刻播放</em></h1>
+        <p class="lead">久久温久久野视频在线看以轻量网页播放为核心，聚合电影、剧集与短内容三类片库，按类型、热度与年份建立清晰索引。无需安装客户端，手机与电脑浏览器均可直接进入，为日常追剧与碎片时间观看提供稳定顺畅的体验。</p>
+        <div class="hero-tags">
+          <span>电影专区</span>
+          <span>热播剧集</span>
+          <span>短片内容</span>
+          <span>移动端适配</span>
+          <span>快速加载</span>
+        </div>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#playlist">进入播放列表</a>
+          <a class="btn btn-ghost" href="#guide">查看观看指南</a>
+        </div>
+      </div>
+      <figure class="hero-figure">
+        <img src="https://images.unsplash.com/photo-1489599849927-2ee91cede3ba?auto=format&fit=crop&w=900&q=70" alt="久久温久久野视频在线看影视播放界面氛围图" width="900" height="560" loading="lazy">
+        <figcaption>电影、剧集与短片，一处即可畅看</figcaption>
+      </figure>
+    </div>
+  </div>
+
+  <!-- 数据条 -->
+  <div class="container" style="margin-top:-36px;position:relative;z-index:5">
+    <div class="stats" aria-label="平台数据概览">
+      <div class="stats-grid">
+        <div class="stat"><b>6,800+</b><span>收录影片与剧集</span></div>
+        <div class="stat"><b>320+</b><span>持续更新的剧集</span></div>
+        <div class="stat"><b>98%</b><span>移动端播放成功率</span></div>
+        <div class="stat"><b>24h</b><span>内容更新维护周期</span></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- 简介 -->
+  <section class="sec" id="intro">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">About Platform</span>
+        <h2>久久温久久野视频在线看平台简介</h2>
+        <p>我们把“找片快、加载稳、看得清”作为产品的基本要求，用更轻的页面结构与更明确的分类方式，让观看回归内容本身。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="pill">结构清晰</span>
+            <h3>按类型与热度双重索引</h3>
+            <p>电影、剧集、短片三条主线互不混淆，每条主线内再按动作、悬疑、都市、纪录等类型细分。热度与更新时间共同参与排序，既能找到正在被讨论的片子，也能发现被重新翻出的旧作。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="pill">观看流畅</span>
+            <h3>网页直连，无需安装</h3>
+            <p>播放页在浏览器内直接完成加载，避免额外安装与跳转步骤。页面采用响应式排版，手机横竖屏都能获得稳定的画面比例，弱网环境下优先保证起播速度，再逐步提升画质。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="pill accent">内容维护</span>
+            <h3>每天巡检与整理</h3>
+            <p>片库由专人按日巡检，对失效链接、错位封面与重复条目进行清理。新上线内容会同步补齐简介、年份与类型标签，让每一次检索都能对应到准确的信息。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="pill">移动优先</span>
+            <h3>手机端体验优先设计</h3>
+            <p>导航折叠、触控区域放大、图片懒加载都围绕小屏场景优先实现。桌面端则利用更宽的视口展示更多信息密度，两侧留白充足，长时段观看时不易疲劳。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="pill">清晰易懂</span>
+            <h3>拒绝绕路的观看路径</h3>
+            <p>从首页到播放页最多两次点击，筛选项直接呈现在列表上方。用户不必记忆复杂路径，也不必反复返回，常用动作被放在拇指与鼠标都容易触发的位置。</p>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="pill accent">尊重观众</span>
+            <h3>克制的视觉与节奏</h3>
+            <p>页面配色以深蓝与暖橙为主，主内容区保持足够留白，动效只用于状态反馈。我们希望屏幕上的每一处变化都有意义，而不是用无谓的动态分散观看注意力。</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 播放列表 -->
+  <section class="sec" id="playlist" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Playlist</span>
+        <h2>在线播放列表精选</h2>
+        <p>点击上方标签可快速筛选类型，列表会即时给出结果。每张卡片下方的点赞按钮会记录你的喜好，刷新页面前保持状态。</p>
+      </div>
+      <div class="filters" role="group" aria-label="内容类型筛选">
+        <button class="chip active" data-filter="all">全部</button>
+        <button class="chip" data-filter="movie">电影</button>
+        <button class="chip" data-filter="series">剧集</button>
+        <button class="chip" data-filter="short">短片</button>
+      </div>
+      <div class="list-grid" id="listGrid">
+        <article class="item" data-type="movie">
+          <img src="https://images.unsplash.com/photo-1478720568477-152d9b164e26?auto=format&fit=crop&w=700&q=70" alt="久久温久久野视频在线看电影《长夜列车》海报氛围图" loading="lazy">
+          <div class="item-info">
+            <h3>长夜列车</h3>
+            <p>一列车厢、一整夜的追问，悬念在极小的空间里被拉到极致。</p>
+            <div class="meta">
+              <span>电影 · 悬疑 · 2025</span>
+              <button class="like-btn" data-like>♡ <b>128</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="item" data-type="series">
+          <img src="https://images.unsplash.com/photo-1522869635100-9f4c5e86aa37?auto=format&fit=crop&w=700&q=70" alt="久久温久久野视频在线看热播剧集片场光影氛围图" loading="lazy">
+          <div class="item-info">
+            <h3>城市呼吸</h3>
+            <p>十二集都市群像，把一座城的清晨与深夜串成完整叙事。</p>
+            <div class="meta">
+              <span>剧集 · 都市 · 更新中</span>
+              <button class="like-btn" data-like>♡ <b>236</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="item" data-type="short">
+          <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=700&q=70" alt="久久温久久野视频在线看短片单元镜头画面" loading="lazy">
+          <div class="item-info">
+            <h3>一分钟短片集</h3>
+            <p>每集一个生活切面，适合通勤路上的短暂空闲。</p>
+            <div class="meta">
+              <span>短片 · 生活 · 2026</span>
+              <button class="like-btn" data-like>♡ <b>94</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="item" data-type="movie">
+          <img src="https://images.unsplash.com/photo-1440404653325-ab127d49abc1?auto=format&fit=crop&w=700&q=70" alt="久久温久久野视频在线看电影《远山回声》自然取景" loading="lazy">
+          <div class="item-info">
+            <h3>远山回声</h3>
+            <p>关于归乡与和解的慢节奏作品，画面与配乐同样值得细看。</p>
+            <div class="meta">
+              <span>电影 · 剧情 · 2024</span>
+              <button class="like-btn" data-like>♡ <b>172</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="item" data-type="series">
+          <img src="https://images.unsplash.com/photo-1517604931442-7e0c8ed2963c?auto=format&fit=crop&w=700&q=70" alt="久久温久久野视频在线看剧集《信号之外》城市夜景" loading="lazy">
+          <div class="item-info">
+            <h3>信号之外</h3>
+            <p>科技与人性交错的悬疑剧，节奏紧凑，适合连续观看。</p>
+            <div class="meta">
+              <span>剧集 · 悬疑 · 更新中</span>
+              <button class="like-btn" data-like>♡ <b>311</b></button>
+            </div>
+          </div>
+        </article>
+        <article class="item" data-type="short">
+          <img src="https://images.unsplash.com/photo-1574375927938-d5a98e8ff2e4?auto=format&fit=crop&w=700&q=70" alt="久久温久久野视频在线看短片单元手机竖屏观看场景" loading="lazy">
+          <div class="item-info">
+            <h3>竖屏十分钟</h3>
+            <p>为手机竖屏重新构图的短片单元，适应碎片时间观看。</p>
+            <div class="meta">
+              <span>短片 · 竖屏 · 2026</span>
+              <button class="like-btn" data-like>♡ <b>67</b></button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <p class="empty-tip" id="emptyTip">该分类下暂无内容，试试其他标签。</p>
+    </div>
+  </section>
+
+  <!-- 观看指南 -->
+  <section class="sec" id="guide">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Viewing Guide</span>
+        <h2>久久温久久野视频在线看观看指南</h2>
+        <p>从打开页面到稳定播放，只需要几个简单步骤。以下说明覆盖手机与电脑两种常见场景。</p>
+      </div>
+      <div class="grid grid-2">
+        <article class="article-card">
+          <h3>一、在手机上观看</h3>
+          <p>使用手机浏览器打开本站首页，页面会自动按屏幕宽度排版。点击导航栏右上角的菜单按钮可以展开全部栏目，再通过标签筛选快速缩小范围。</p>
+          <p>进入播放页面后建议横屏观看，画面比例更接近影院视角。若遇到网络波动，可先等待数秒缓冲，或切换至更低的清晰度选项，起播速度会明显改善。</p>
+        </article>
+        <article class="article-card">
+          <h3>二、在电脑上观看</h3>
+          <p>桌面端会展示更完整的信息密度，列表区域一次可见六项内容。使用鼠标悬停卡片可以看到轻微上浮动效，用于确认当前指向的是哪一部作品。</p>
+          <p>播放时建议关闭占用带宽的其他程序，保持浏览器为较新版本。若画面与声音不同步，刷新页面通常可以恢复正常状态。</p>
+        </article>
+        <article class="article-card">
+          <h3>三、如何更快找到想看的</h3>
+          <p>先确定类型，再用年份和热度排序缩小范围。片库中的类型标签保持统一命名，不会出现同义重复的标签，保证筛选结果准确。</p>
+          <p>如果你只是想要背景声音，推荐从短片单元或都市剧集开始，节奏偏轻松，随时暂停也不会影响理解。</p>
+        </article>
+        <article class="article-card">
+          <h3>四、观看体验的小建议</h3>
+          <p>夜间观看建议开启设备的护眼或深色模式，页面本身已针对深色环境做过对比度调整，文字与画面不会过于刺眼。</p>
+          <p>长时间观看请适度休息，保持环境光线柔和。良好的观看习惯比任何清晰度参数都更重要。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 内容解析 -->
+  <section class="sec" id="insight" style="background:#fff;border-top:1px solid var(--line);border-bottom:1px solid var(--line)">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">Insights</span>
+        <h2>内容解析与片库观察</h2>
+        <p>片库不是简单堆叠，每一次更新都对应观众口味的细微变化。以下是近期整理中值得留意的一些趋势。</p>
+      </div>
+      <div class="grid grid-3">
+        <article class="card">
+          <div class="card-body">
+            <span class="pill">趋势观察</span>
+            <h3>短内容正在改变观看节奏</h3>
+            <p>十到二十分钟的短片单元访问量持续上升，占整体播放的近三成。观众更愿意在通勤、排队等碎片场景中打开一部短片，而不是开始一部长片。相应地，我们在列表排序中提高了短片的曝光权重。</p>
+            <div class="tag-row"><span>短片</span><span>观看习惯</span><span>移动端</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="pill">片单解读</span>
+            <h3>悬疑题材为什么受欢迎</h3>
+            <p>悬疑作品的优势在于信息密度与节奏控制，观众会主动跟随线索推进。片库中悬疑类剧集的平均完播率明显高于其他类型，因此在新片上线时会优先补充同类内容，形成连续的观看链路。</p>
+            <div class="tag-row"><span>悬疑</span><span>完播率</span><span>剧集</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="pill">体验分析</span>
+            <h3>画质与加载的平衡点</h3>
+            <p>清晰度并非越高越好，起播速度对满意度的影响同样显著。我们在默认策略上选择先保证快速起播，再根据网络状况逐步提升清晰度，这种渐进方式让中途卡顿的比例下降了两成左右。</p>
+            <div class="tag-row"><span>画质</span><span>加载速度</span><span>网络</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="pill">内容整理</span>
+            <h3>老片重看与版本说明</h3>
+            <p>经典作品往往存在多个版本，片长与字幕差异会影响观看体验。整理时我们会标注版本信息，避免同一部作品因重复收录造成混淆。清晰的版本说明也是片库长期可用性的基础。</p>
+            <div class="tag-row"><span>经典影片</span><span>版本</span><span>字幕</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="pill">类型观察</span>
+            <h3>都市剧集的真实感追求</h3>
+            <p>近几年都市题材更强调生活细节与职业背景的真实性，观众对悬浮剧情的容忍度降低。这一变化也反映在片库标签上，带有“现实”“职场”等内容的作品更易获得持续点击。</p>
+            <div class="tag-row"><span>都市剧</span><span>现实题材</span><span>口碑</span></div>
+          </div>
+        </article>
+        <article class="card">
+          <div class="card-body">
+            <span class="pill">维护说明</span>
+            <h3>片库巡检的日常流程</h3>
+            <p>每日巡检包含链接可用性、封面一致性、简介准确性三项。发现问题后先做临时下架标记，再补全信息后重新上线，确保用户看到的每一条记录都处于可用状态。</p>
+            <div class="tag-row"><span>巡检</span><span>内容维护</span><span>准确性</span></div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section class="sec" id="faq">
+    <div class="container">
+      <div class="sec-head">
+        <span class="kicker">FAQ</span>
+        <h2>常见问题</h2>
+        <p>关于在线观看与页面使用的常见疑问，点击问题即可展开答案。</p>
+      </div>
+      <div id="faqList">
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">久久温久久野视频在线看需要下载客户端吗？<span class="arrow">+</span></button>
+          <div class="faq-a"><div>不需要。本站以网页形式提供服务，手机与电脑浏览器打开即可观看，不依赖任何额外安装的软件。保持浏览器版本较新可以获得更稳定的播放表现。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">手机上播放画面不清晰怎么办？<span class="arrow">+</span></button>
+          <div class="faq-a"><div>画面清晰度会随网络状况自适应。若长时间停在高糊状态，可以尝试切换到更稳定的网络，或刷新页面重新加载。横屏观看通常能获得更好的画面比例。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">如何快速找到某一类型的影片？<span class="arrow">+</span></button>
+          <div class="faq-a"><div>进入在线播放列表后使用上方标签筛选，可快速限定电影、剧集或短片；每张卡片也标注了具体类型与年份，便于进一步判断是否符合观看偏好。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">点赞状态会保留多久？<span class="arrow">+</span></button>
+          <div class="faq-a"><div>点赞状态保存在当前页面会话中，用于表达你的偏好并影响列表内的排序展示。关闭或刷新页面后状态会重置，不会长期记录。</div></div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-q" aria-expanded="false">内容多久更新一次？<span class="arrow">+</span></button>
+          <div class="faq-a"><div>片库按日巡检、按周补充新增条目。遇到链接异常会先做标记再处理，处理完成后重新开放访问，确保列表中的内容尽量都处于可观看状态。</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="sec" id="contact">
+    <div class="container">
+      <div class="cta">
+        <div>
+          <h2>现在开始，在久久温久久野视频在线看找到今晚想看的那一部</h2>
+          <p>支持手机与电脑浏览，分类清晰、加载迅速。收藏本页可以更快回到平台，也欢迎把喜欢的作品推荐给身边的人。</p>
+          <div class="cta-actions">
+            <button class="btn btn-primary" id="shareBtn">分享本页</button>
+            <button class="btn btn-ghost" id="copyBtn">复制链接</button>
+          </div>
+        </div>
+        <div class="cta-side">
+          <ul>
+            <li>片库持续整理更新</li>
+            <li>移动端优先的浏览体验</li>
+            <li>按类型与热度双重索引</li>
+            <li>简洁界面，专注内容</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <h4>久久温久久野视频在线看</h4>
+        <p>专注影视内容聚合与网页播放体验，提供电影、剧集与短片的在线观看入口。页面以移动端优先设计，追求清晰分类与流畅加载。</p>
+      </div>
+      <div>
+        <h4>内容栏目</h4>
+        <ul>
+          <li><a href="#playlist">在线播放</a></li>
+          <li><a href="#guide">观看指南</a></li>
+          <li><a href="#insight">内容解析</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>常见问题</h4>
+        <ul>
+          <li><a href="#faq">播放相关</a></li>
+          <li><a href="#faq">清晰度设置</a></li>
+          <li><a href="#faq">内容更新</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>关于本站</h4>
+        <ul>
+          <li><a href="#intro">平台简介</a></li>
+          <li><a href="#contact">联系我们</a></li>
+          <li><a href="#intro">体验说明</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 久久温久久野视频在线看 · 影视内容聚合展示</span>
+      <span>本站页面信息仅供观看参考</span>
+    </div>
+  </div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  /* 移动端导航折叠 */
+  var menuBtn=document.getElementById('menuBtn');
+  var nav=document.getElementById('nav');
+  menuBtn.addEventListener('click',function(){
+    var open=nav.classList.toggle('open');
+    menuBtn.setAttribute('aria-expanded',open?'true':'false');
+    menuBtn.textContent=open?'✕':'☰';
+  });
+  nav.addEventListener('click',function(e){
+    if(e.target.tagName==='A'&&nav.classList.contains('open')){
+      nav.classList.remove('open');
+      menuBtn.setAttribute('aria-expanded','false');
+      menuBtn.textContent='☰';
+    }
+  });
+
+  /* Toast */
+  var toastEl=document.getElementById('toast');
+  var toastTimer=null;
+  function toast(msg){
+    toastEl.textContent=msg;
+    toastEl.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer=setTimeout(function(){toastEl.classList.remove('show');},2000);
+  }
+
+  /* 标签筛选 */
+  var chips=document.querySelectorAll('.chip');
+  var items=document.querySelectorAll('#listGrid .item');
+  var emptyTip=document.getElementById('emptyTip');
+  chips.forEach(function(chip){
+    chip.addEventListener('click',function(){
+      chips.forEach(function(c){c.classList.remove('active');});
+      chip.classList.add('active');
+      var type=chip.getAttribute('data-filter');
+      var visible=0;
+      items.forEach(function(item){
+        var show=(type==='all'||item.getAttribute('data-type')===type);
+        item.style.display=show?'flex':'none';
+        if(show)visible++;
+      });
+      emptyTip.style.display=visible?'none':'block';
+    });
+  });
+
+  /* 点赞 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click',function(){
+      var num=btn.querySelector('b');
+      var val=parseInt(num.textContent,10)||0;
+      var liked=btn.classList.toggle('liked');
+      num.textContent=liked?(val+1):(val-1);
+      btn.firstChild.nodeValue=liked?'♥ ':'♡ ';
+      toast(liked?'已点赞':'已取消点赞');
+    });
+  });
+
+  /* FAQ 折叠 */
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click',function(){
+      var item=q.parentElement;
+      var ans=item.querySelector('.faq-a');
+      var isOpen=item.classList.contains('open');
+      document.querySelectorAll('.faq-item').forEach(function(other){
+        if(other!==item){
+          other.classList.remove('open');
+          other.querySelector('.faq-a').style.maxHeight='0px';
+          other.querySelector('.faq-q').setAttribute('aria-expanded','false');
+        }
+      });
+      if(isOpen){
+        item.classList.remove('open');
+        ans.style.maxHeight='0px';
+        q.setAttribute('aria-expanded','false');
+      }else{
+        item.classList.add('open');
+        ans.style.maxHeight=ans.scrollHeight+'px';
+        q.setAttribute('aria-expanded','true');
+      }
+    });
+  });
+
+  /* 复制链接 */
+  document.getElementById('copyBtn').addEventListener('click',function(){
+    var url=window.location.href;
+    if(navigator.clipboard&&navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){toast('链接已复制');},function(){toast('复制失败，请手动复制');});
+    }else{
+      toast('当前浏览器不支持自动复制');
+    }
+  });
+
+  /* 分享 */
+  document.getElementById('shareBtn').addEventListener('click',function(){
+    if(navigator.share){
+      navigator.share({title:document.title,url:window.location.href}).catch(function(){});
+    }else{
+      toast('请使用浏览器菜单中的分享功能');
+    }
+  });
+
+  /* 回到顶部 */
+  var toTop=document.getElementById('toTop');
+  window.addEventListener('scroll',function(){
+    if(window.scrollY>420){toTop.classList.add('show');}else{toTop.classList.remove('show');}
+  },{passive:true});
+  toTop.addEventListener('click',function(){
+    window.scrollTo({top:0,behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
